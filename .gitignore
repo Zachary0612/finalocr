@@ -1,0 +1,101 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+.ipynb_checkpoints/
+
+# Python packaging and build artifacts
+*.egg-info/
+.eggs/
+dist/
+build/
+site/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+!.env.*.template
+
+# IDE and editor files
+.idea/
+.vscode/
+.windsurf/
+*.swp
+*.swo
+
+# Uploads, temp files, and caches
+uploads/
+.cache/
+tmp/
+temp/
+*.tmp
+
+# Logs and runtime state
+logs/
+*.log
+*.pid
+*.pid.lock
+server.log
+server_err.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build archives and local exports
+*.zip
+test_export_*.xlsx
+
+# Local tooling runtime data
+.langgraph_api/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.cache/
+frontend/.vite/
+frontend/coverage/
+frontend/.turbo/
+static/vue/
+
+# Docker middleware runtime data
+docker-data/
+
+# Java build output
+java-control-plane/target/
+java-control-plane/.gradle/
+*.class
+out/
+
+# Local startup helpers
+start.bat
