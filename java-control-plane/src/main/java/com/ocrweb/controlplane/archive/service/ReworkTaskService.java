@@ -1,4 +1,4 @@
-﻿package com.ocrweb.controlplane.archive.service;
+package com.ocrweb.controlplane.archive.service;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
